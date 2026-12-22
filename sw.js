@@ -18,7 +18,7 @@
 // previous deploy stored beside this deploy's files would mix two builds,
 // and main.dart.mjs and main.dart.wasm from different builds do not run.
 
-const BUILD = '6ed5a03fae30';
+const BUILD = '289e0e609040';
 const CACHE = `askance-${BUILD}`;
 
 self.addEventListener('install', (event) => {
